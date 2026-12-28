@@ -1,6 +1,4 @@
-### Hello, name's Ernest 👋
 
-To get you started, let me just tell you, you landed in no ordinary place. This place is exactly where great things are bound to happen in the nearest future, so tag along fella, the future is now. (The future ➡️ command line java apllications)
 <!--
 Technologies I use: 
 
